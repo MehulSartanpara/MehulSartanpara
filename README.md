@@ -1,30 +1,22 @@
-# Mehul Sartanpara
+<picture><img src="assets/liquid-after-hours.png" width="920" alt="Liquid after hours. An illustrated receipt printer stamps 02:00 on a slip of Liquid code."></picture>
 
-<picture><img src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/shopify.svg" width="18" height="21" alt=""></picture> **Full-stack Shopify developer** · India
+### Mehul Sartanpara
 
-I’ve spent 7+ years working on both sides of a Shopify store, from the storefront and checkout to the apps and integrations behind them.
+I’m a full-stack Shopify developer in India. For 7+ years, I’ve worked on both sides of the counter.
 
-## What shoppers see
-
-I care about how quickly a product page opens on a phone and how easily someone can get from there to checkout. I build custom themes with Liquid, headless storefronts with Hydrogen and React, and checkout UI extensions for Shopify Plus.
-
-## What merchants use
-
-I build custom apps around the way a merchant runs a store. I use Shopify Functions to put business rules into code and the Admin API to connect Shopify with the tools the team already uses.
-
-## Inside my toolkit
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Creact%2Cnodejs%2Cgraphql&amp;theme=dark">
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,graphql&amp;theme=light" width="156" alt="TypeScript, React, Node.js, and GraphQL">
-</picture>
+<table>
+<tr>
+<td width="50%" valign="top"><strong>Shop floor</strong><br>Custom Liquid themes, headless storefronts and the steps that carry a shopper through checkout.</td>
+<td width="50%" valign="top"><strong>Back office</strong><br>Custom apps, Shopify Functions and API integrations that fit the way merchants run their stores.</td>
+</tr>
+</table>
 
 <details>
-<summary>Browse the stack by area</summary>
+<summary>Open the tool drawer</summary>
 
-- **Storefront** · Liquid, Dawn, TypeScript, React, Hydrogen, Next.js
-- **Backend** · Node.js, PHP, Laravel, MySQL, PostgreSQL
-- **Integrations** · GraphQL, Shopify Admin API, Storefront API
+- **Storefront** · Liquid, Hydrogen, React, TypeScript
+- **Backend** · Node.js, PHP, Laravel, PostgreSQL
+- **Shopify** · Checkout UI extensions, GraphQL Admin API, Storefront API
 
 </details>
 
