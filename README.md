@@ -1,22 +1,22 @@
-<picture><img src="assets/liquid-after-hours.png" width="920" alt="Liquid after hours. An illustrated receipt printer stamps 02:00 on a slip of Liquid code."></picture>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/storefront-motion.svg#still">
+  <img src="assets/storefront-motion.svg" width="960" alt="Mehul Sartanpara, full-stack Shopify developer. An animated storefront traces an order from the shop window through checkout to the systems below.">
+</picture>
 
-### Mehul Sartanpara
+I’m **Mehul Sartanpara**, a full-stack Shopify developer based in India. For 7+ years, I’ve worked on how a store feels to its shoppers and how it runs for its merchants.
 
-I’m a full-stack Shopify developer in India. For 7+ years, I’ve worked on both sides of the counter.
+### From window shopping to checkout
 
-<table>
-<tr>
-<td width="50%" valign="top"><strong>Shop floor</strong><br>Custom Liquid themes, headless storefronts and the steps that carry a shopper through checkout.</td>
-<td width="50%" valign="top"><strong>Back office</strong><br>Custom apps, Shopify Functions and API integrations that fit the way merchants run their stores.</td>
-</tr>
-</table>
+- **Storefront** · I build custom Liquid themes and headless storefronts with Hydrogen and React. I care about how quickly a product page opens on a phone.
+- **Checkout** · I work with Shopify Plus checkout UI extensions and Shopify Functions to shape the buying experience and implement store rules.
+- **Systems** · I build custom apps and connect Shopify to the tools a merchant already uses through the Admin API.
 
 <details>
-<summary>Open the tool drawer</summary>
+<summary>Inside my toolkit</summary>
 
-- **Storefront** · Liquid, Hydrogen, React, TypeScript
-- **Backend** · Node.js, PHP, Laravel, PostgreSQL
-- **Shopify** · Checkout UI extensions, GraphQL Admin API, Storefront API
+- **Storefront** · Liquid, Dawn, TypeScript, React, Hydrogen, Next.js
+- **Backend** · Node.js, PHP, Laravel, MySQL, PostgreSQL
+- **APIs** · GraphQL, Shopify Admin API, Storefront API
 
 </details>
 

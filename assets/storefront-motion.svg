@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="still" width="960" height="368" viewBox="0 0 960 368" role="img" aria-labelledby="title description">
+  <title id="title">Mehul Sartanpara — Full-stack Shopify developer</title>
+  <desc id="description">An isometric storefront assembles above two translucent circuit boards. A light travels from the shop window to checkout and the systems below.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".48" gradientUnits="objectBoundingBox">
+      <stop stop-color="#18162e"/><stop offset=".52" stop-color="#181933"/><stop offset="1" stop-color="#11263c"/>
+    </linearGradient>
+    <radialGradient id="ambient">
+      <stop stop-color="#6766bd" stop-opacity=".44"/><stop offset="1" stop-color="#29294e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="name" x1="0" y1=".58" x2="1" y2=".42">
+      <stop stop-color="#cdc0ff"/><stop offset=".56" stop-color="#e3bdff"/><stop offset="1" stop-color="#ffbea9"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#b5b4ff"/><stop offset=".52" stop-color="#8284d3"/><stop offset="1" stop-color="#5c6dae"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#ab91f3"/><stop offset=".48" stop-color="#787ed6"/><stop offset="1" stop-color="#425c98"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#c9849e"/><stop offset="1" stop-color="#ffcf99"/>
+    </linearGradient>
+    <linearGradient id="board" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#393060"/><stop offset=".5" stop-color="#454e83"/><stop offset="1" stop-color="#28526d"/>
+    </linearGradient>
+    <pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".85" fill="#a8a9da" opacity=".32"/>
+    </pattern>
+    <pattern id="stripes" width="35" height="50" patternUnits="userSpaceOnUse" patternTransform="skewX(-20)">
+      <rect width="35" height="50" fill="#c3b6ff"/><rect width="17" height="50" fill="#605c9e"/>
+    </pattern>
+    <style>
+      .type { font-family: Inter, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .label { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+      .edge { stroke-linejoin: round; stroke-linecap: round; }
+      .packet { opacity: 0; stroke-dasharray: .085 .915; }
+      .reflection { opacity: 0; }
+      #still:target * { animation: none !important; }
+      @media (prefers-reduced-motion: no-preference) {
+        .base { animation: rise .75s cubic-bezier(.2,.75,.2,1) both; }
+        .middle { animation: rise .85s .15s cubic-bezier(.2,.75,.2,1) both; }
+        .shell { animation: settle 1s .28s cubic-bezier(.15,.82,.25,1) both; }
+        .windows { animation: light .76s .86s ease-out both; }
+        .canopy { animation: settle .9s .69s cubic-bezier(.15,.82,.25,1) both; }
+        .outline { animation: trace 1.4s .2s ease-out both; }
+        .packet { animation: route 6s 1.58s ease-in-out infinite both; }
+        .gate { animation: checkout 6s 1.58s ease-in-out infinite both; }
+        .system { animation: register 6s 1.58s ease-in-out infinite both; }
+        .reflection { animation: sweep 6s 1.58s ease-in-out infinite both; }
+      }
+      @keyframes rise { from { opacity: .22; transform: translateY(25px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes settle { from { opacity: .16; transform: translateY(-32px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes light { from { opacity: .16; } to { opacity: 1; } }
+      @keyframes trace { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+      @keyframes route {
+        0% { opacity: 0; stroke-dashoffset: .085; }
+        5% { opacity: 1; }
+        48% { opacity: 1; }
+        56%, 100% { opacity: 0; stroke-dashoffset: -.91; }
+      }
+      @keyframes checkout { 0%, 17%, 40%, 100% { opacity: .32; } 28% { opacity: 1; } }
+      @keyframes register { 0%, 43%, 65%, 100% { opacity: .32; } 54% { opacity: 1; } }
+      @keyframes sweep {
+        0%, 64% { opacity: 0; transform: translateX(-36px); }
+        72% { opacity: .4; }
+        89%, 100% { opacity: 0; transform: translateX(109px); }
+      }
+    </style>
+    <clipPath id="display"><rect x="14" y="20" width="102" height="53" rx="1.5"/></clipPath>
+  </defs>
+
+  <rect width="960" height="368" rx="18" fill="url(#night)"/>
+  <ellipse cx="733" cy="172" rx="300" ry="203" fill="url(#ambient)"/>
+  <path d="M514 10H944V356H514Z" fill="url(#dots)"/>
+  <g fill="none" stroke="#b1b4f2" opacity=".12" transform="rotate(-9 729 245)">
+    <ellipse cx="729" cy="245" rx="201" ry="63"/><ellipse cx="729" cy="245" rx="224" ry="75" stroke-dasharray="2 9"/>
+  </g>
+
+  <g class="type">
+    <g transform="translate(42 42)" fill="none" stroke-width="2.4" class="edge">
+      <path d="m0 9 7-7 7 7-7 7z" stroke="#cbbcff"/><path d="m11 9 7-7 7 7-7 7z" stroke="#ffbd9e"/>
+    </g>
+    <text class="label" x="79" y="56" fill="#dfdffc" font-size="14" letter-spacing="1.5">FULL-STACK SHOPIFY DEVELOPER</text>
+    <text x="39" y="157" font-size="87" font-weight="740" letter-spacing="-4" fill="#faf7ff">Mehul</text>
+    <text x="38" y="236" font-size="82" font-weight="740" letter-spacing="-4.8" fill="url(#name)">Sartanpara</text>
+    <g class="label" font-size="15" fill="#d3d8ef">
+      <circle cx="47" cy="297" r="3.6" fill="#c6baff"/><text x="60" y="302">Storefront</text>
+      <path d="M159 297h23m-5-4 5 4-5 4" fill="none" stroke="#807fa7"/>
+      <circle cx="198" cy="297" r="3.6" fill="#ffbd9e"/><text x="210" y="302">Checkout</text>
+      <path d="M294 297h23m-5-4 5 4-5 4" fill="none" stroke="#807fa7"/>
+      <circle cx="333" cy="297" r="3.6" fill="#a2f1db"/><text x="345" y="302">Systems</text>
+    </g>
+  </g>
+
+  <!-- The two boards and storefront share the same axonometric projection. -->
+  <g class="edge" transform="translate(5 -5)">
+    <ellipse cx="720" cy="314" rx="125" ry="20" fill="#11162b" opacity=".58"/>
+    <g class="base">
+      <path d="m556 255 110-57 195 58v7l-109 62-196-61z" fill="#252d4a" stroke="#687ba3"/>
+      <path d="m556 255 111-61 194 60-109 63z" fill="url(#board)" stroke="#8393ba"/>
+      <path d="m576 254 92-49 170 50-89 51z" fill="none" stroke="#8b8ebc" stroke-width=".8"/>
+      <path d="m600 254 27-15 58 17m-66 11 19-11 14 4m170-2-33 18-26-8" fill="none" stroke="#819db7"/>
+      <path d="m703 277 24-13 31 9-24 14z" fill="#223149" stroke="#9be5dc"/>
+      <path d="m711 277 16-8 19 5-15 9z" fill="#8be3d2"/>
+      <path d="m715 288-5 3m12-1-5 3m13-1-5 3m22-29 6-3m-14 1 6-3" stroke="#9cc8c6"/>
+    </g>
+    <g class="middle">
+      <path d="m554 231 110-61 196 59v7l-110 62-196-60z" fill="#2e3453" stroke="#8993b6"/>
+      <path d="m554 230 110-61 196 60-111 62z" fill="url(#board)" stroke="#a4a6d2"/>
+      <path d="m571 229 94-50 175 51-92 51z" fill="none" stroke="#9b9cc4" stroke-width=".9"/>
+      <path d="m580 229 30 9 18-10 38 12m70 35 22-12m37-11 26-14" fill="none" stroke="#a0a1c5"/>
+    </g>
+
+    <!-- Shop body, recessed display window, checkout door and side glazing. -->
+    <g class="shell">
+      <path d="m580 124 184 54v90l-184-54z" fill="#515985" stroke="#bbc0e7" stroke-width="2"/>
+      <path d="m764 178 75-42v90l-75 42z" fill="#39476b" stroke="#9aa9c9" stroke-width="2"/>
+      <path d="m580 124 75-42 184 54-75 42z" fill="url(#roof)" stroke="#bcc1ed" stroke-width="2"/>
+      <g class="windows">
+        <g transform="matrix(1 .294 0 1 580 124)">
+          <rect x="10" y="16" width="110" height="62" rx="2" fill="#333d61" stroke="#c2b9f5" stroke-width="2"/>
+          <rect x="14" y="20" width="102" height="53" rx="1.5" fill="url(#glass)"/>
+          <path d="M24 21h19L15 50V33zm26 0h8L14 66v-8z" fill="#dde3ff" opacity=".24"/>
+          <g clip-path="url(#display)"><path class="reflection" d="M23 18h17L5 76h-17z" fill="#f1e9ff"/></g>
+          <path d="M16 70h98" stroke="#e2d8ff" stroke-width="2"/>
+          <path d="M52 45h30l3 20H49z" fill="#dcd6ff" stroke="#43486e" stroke-width="1.5"/>
+          <path d="M59 46v-4a7 7 0 0 1 14 0v4" fill="none" stroke="#eadeff" stroke-width="2.5"/>
+          <path d="m64 55 3 3 5-6" stroke="#665b98" fill="none" stroke-width="1.8"/>
+          <rect x="132" y="16" width="39" height="71" fill="#303a58" stroke="#c8c9ea" stroke-width="2"/>
+          <rect x="136" y="20" width="31" height="53" fill="url(#door)"/>
+          <path d="m139 43 24-19m-16 25 17-14" stroke="#ffeed4" opacity=".35" stroke-width="2"/>
+          <path d="M162 52v8" stroke="#fff0d7" stroke-width="3"/>
+          <path d="M3 83h121" stroke="#bcc3ed" stroke-width="2.5"/>
+        </g>
+        <g transform="matrix(.68 -.38 0 1 764 178)">
+          <rect x="13" y="14" width="82" height="49" fill="#364666" stroke="#a2b6d1" stroke-width="2"/>
+          <rect x="18" y="19" width="72" height="39" fill="#577495"/>
+          <path d="M39 19v39m26-39v39" stroke="#273854" stroke-width="3"/>
+          <path d="M18 46l22-26m9 36 26-32" stroke="#bed7eb" stroke-width="3" opacity=".27"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- The alternating awning bands make the shop legible at phone size. -->
+    <g class="canopy">
+      <path d="m569 116 83-46 199 59-83 47z" fill="url(#roof)" stroke="#d6d2fa" stroke-width="2"/>
+      <path d="m569 116 199 60v9l-199-59z" fill="#7b80bb" stroke="#b1b4e6" stroke-width="1.5"/>
+      <path d="m768 176 83-47v9l-83 47z" fill="#536894" stroke="#9db2d3" stroke-width="1.5"/>
+      <path d="m590 116 65-35 173 50-64 35z" fill="#8186c1" stroke="#d8d8f9" stroke-width="1.2"/>
+      <g transform="matrix(1 .295 0 1 570 118)">
+        <path d="M-14 32 2 6h192l-16 26z" fill="url(#stripes)" stroke="#dfd6ff" stroke-width="1.6"/>
+        <path d="M-14 32h192v5q-5 6-12 2-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-6 4-12 0-7 4-12-2z" fill="#aba0e9" stroke="#dfd3ff" stroke-width="1.2"/>
+      </g>
+      <path d="m641 109 28-16 48 14v8l-28 15-48-14z" fill="#6873a9" stroke="#bac7ec" stroke-width="1.2"/>
+      <path d="m641 108 28-15 48 14-28 15z" fill="#c3c6e8"/>
+      <path d="m655 108 13-7m-6 9 13-7m-6 9 13-7m-6 9 13-7m-6 9 13-7" fill="none" stroke="#7d86b0" stroke-width="1.5"/>
+      <path class="outline" d="m569 116 83-46 199 59-83 47z" fill="none" stroke="#eee7ff" stroke-opacity=".68" stroke-width="1.8" pathLength="1" stroke-dasharray="1"/>
+    </g>
+
+    <!-- An order crosses the display, touches checkout, then reaches the lower board. -->
+    <path id="route" d="M648 209v23l72 22 35-19v37l-32 18v9l13 4" pathLength="1" fill="none"/>
+    <use href="#route" stroke="#233349" stroke-width="5"/>
+    <use href="#route" stroke="#a4efd9" stroke-opacity=".74" stroke-width="1.45"/>
+    <use href="#route" class="packet" stroke="#6bf7db" stroke-opacity=".3" stroke-width="9"/>
+    <use href="#route" class="packet" stroke="#e0fff5" stroke-width="3.6"/>
+    <circle cx="648" cy="209" r="3.3" fill="#ddc9ff" stroke="#f0e6ff"/>
+    <circle cx="755" cy="235" r="8" class="gate" fill="none" stroke="#ffcbb4" stroke-width="2" opacity=".32"/>
+    <circle cx="755" cy="235" r="3.4" fill="#ffc6a5"/>
+    <circle cx="736" cy="303" r="8" class="system" fill="none" stroke="#afffe7" stroke-width="2" opacity=".32"/>
+    <circle cx="736" cy="303" r="3.4" fill="#b5ffe8"/>
+  </g>
+</svg>
